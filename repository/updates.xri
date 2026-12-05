@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+   ============================================================
+   PixInsight update-repository manifest — SaturatedStarRestore
+   ============================================================
+   PixInsight reads this file to discover and install the script package.
+
+   HOW USERS ADD THE REPOSITORY (in PixInsight):
+     Resources > Updates > Manage Repositories > Add
+     URL: https://raw.githubusercontent.com/theak7033/pixinsight-scripts-saturated-star-restore/main/repository/
+     (PixInsight then fetches  <URL>/updates.xri  — i.e. this file.)
+
+   TO RELEASE A NEW VERSION:
+     tools/build-package.sh <version>
+     That rebuilds the zip and writes fileName, sha1, releaseDate and the
+     title below. Then commit repository/ and push to main.
+
+   The <signature> block is a PLACEHOLDER, as in pixinsight-scripts-mtf-recovery.
+   Current builds install script packages from an unsigned manifest; if yours
+   refuses it, install through Script > Feature Scripts instead (see README).
+   ============================================================
+-->
+<xri version="1.0">
+   <description>
+      <p>SaturatedStarRestore — rebuilds clipped (saturated) star cores in a linear
+      image by fitting a Moffat profile to the unsaturated wings of each star.</p>
+   </description>
+
+   <platform os="all" arch="noarch" version="1.9.4:2.0.0">
+      <package fileName="SaturatedStarRestore-0.1.5.zip"
+               sha1="0b2834e2dc6c7594bf14980d50650ff354ef5fe8"
+               type="script"
+               releaseDate="20261205"
+               installPrefix=""
+               removeBeforeInstall="false">
+         <title>SaturatedStarRestore 0.1.5</title>
+         <description>
+            <p>Installs Script &gt; Utilities &gt; SaturatedStarRestore. Run it on a linear
+            image; it finds flat-topped (clipped) stars, fits a Moffat profile to their
+            unsaturated wings, rebuilds the cores and writes a new 32-bit image with the
+            FITS header and plate solution copied. Requires PixInsight 1.9.4 or newer.</p>
+         </description>
+      </package>
+   </platform>
+
+   <signature>
+      PLACEHOLDER_SIGNATURE__sign_with_your_PixInsight_developer_certificate
+   </signature>
+</xri>
